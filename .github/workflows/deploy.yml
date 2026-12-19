@@ -22,12 +22,14 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
+          flutter-version: "3.50.3" # your local version
+          cache: true
           channel: stable
 
       - run: flutter pub get
 
       # Use --base-href "/" if your repo is <username>.github.io
-      - run: flutter build web --release --base-href "https://github.com/amollokhande1234/portfolio.git"
+      - run: flutter build web --release --base-href "/portfolio/"
 
       - uses: actions/upload-pages-artifact@v3
         with:
