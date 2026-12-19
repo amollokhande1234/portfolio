@@ -1,0 +1,28 @@
+name: developer_portfolio
+description: A text-first Flutter developer portfolio.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  go_router: ^16.0.0
+  flutter_bloc: ^9.1.1
+  url_launcher: ^6.3.2
+  shared_preferences: ^2.5.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: false
+  fonts:
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/fraunces.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter.ttf
